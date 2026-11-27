@@ -13,9 +13,12 @@ const routes: RouteRecordRaw[] = [
 	{
 		path: '/avatars',
 		name: 'Avatars',
-		component: () => import('@/views/Avatars.vue'),
+		children: [
+			{ path: '', component: () => import('@/views/Avatars.vue') },
+			{ path: 'history', component: () => import('@/views/AvatarsHistory.vue') }
+		],
 		meta: {
-			title: '我的历史头像'
+			title: '我的头像'
 		}
 	},
 	{

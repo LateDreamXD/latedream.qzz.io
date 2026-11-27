@@ -1,0 +1,37 @@
+[
+  {
+    "platform": "Cravatar / Gravatar",
+    "url": "https://cn.cravatar.com/avatar/93d88ada207b23e9547d4e56896df8a8.webp?s=640",
+    "size": 640
+  },
+  {
+    "platform": "GitHub",
+    "url": "https://avatars.githubusercontent.com/u/127290936?v=4",
+    "size": 460
+  },
+  {
+    "platform": "Google",
+    "url": "https://lh3.googleusercontent.com/a/ACg8ocIaT1iJTfepTll4TY4XH6iyE0xJPtu3wtJHtU1vf75pTOlLIcA=s640-c-no",
+    "size": 640
+  },
+  {
+    "platform": "QQ",
+    "url": "https://q.qlogo.cn/headimg_dl?dst_uin=3276839942&spec=640",
+    "size": 640
+  },
+  {
+    "platform": "X (Twitter)",
+    "url": "https://pbs.twimg.com/profile_images/2069186835050639360/6k8wGzVc_400x400.jpg",
+    "size": 400
+  },
+  {
+    "platform": "Xbox Live",
+    "url": "https://play.xbox.com/media/images/v1/gamerpic/image?url=wHwbXKif8cus8csoZ03RWwcxuUQ9WVT6xh5XaeeZD01lYI1.K4gGf7cqlZ1YM_tmep01x55yLpArawglr0bNa8y0pfORMP5m085qKX1GhFXRxZHxMrYQG3OGAWAcGwJEqT91A8x8F7H0k0Z6a1HxlR5eeBqhrVTCbEW1Zd3BC95I7XbMyY8i4x58y5atRCj3&imwidth=173&blurSigma=0",
+    "size": 192
+  },
+  {
+    "platform": "自托管",
+    "url": "https://assets.latedream.qzz.io/avatars/latedream/current.webp",
+    "size": 768
+  }
+]

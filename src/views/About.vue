@@ -20,9 +20,9 @@ onMounted(async () => {
 				<Tippy placement="bottom">
 					<img class="w-12 h-12 md:w-14 md:h-14 rounded-full cursor-pointer"
 						src="https://assets.latedream.qzz.io/avatars/latedream/current.webp"
-						@click="$router.push('/avatars')" />
+						@click="$router.push('/avatars')" @contextmenu.prevent="$router.push('/avatars/history')" />
 					<template #content>
-						<span>查看历史头像</span>
+						<span>左键查看社交平台头像<br>右键查看历史头像</span>
 					</template>
 				</Tippy>
 				<div class="flex flex-col">
