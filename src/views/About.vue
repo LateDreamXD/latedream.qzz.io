@@ -5,7 +5,7 @@ import { SkinViewer } from '@daidr/minecraft-skin-renderer/vue3';
 import { WebGLRendererPlugin } from "@daidr/minecraft-skin-renderer/webgl";
 import { HandCoinsIcon } from '@lucide/vue';
 
-const show3DSkin = ref(false);
+const show3DSkin = ref(true);
 const socials = ref<Record<string, any>>({});
 
 onMounted(async () => {
@@ -57,7 +57,7 @@ onMounted(async () => {
 						animation="idle" :rotation="{
 							phi: 1.4,
 							theta: -0.4
-						}" slim style="width: 120px; height: 240px; cursor: pointer;"
+						}" slim gaze style="width: 120px; height: 240px; cursor: pointer;"
 						@click="show3DSkin = false;" />
 					<template #content>
 						<span>切换 {{ show3DSkin ? '2D 图片' : '3D 渲染' }}</span>

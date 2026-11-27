@@ -6,6 +6,7 @@ export default <UserConfig>{
 	resolve: {
 		alias: {
 			'@': '/src',
+			'@daidr/minecraft-skin-renderer': '/vendors/@nightdream-cn/mc-skin-renderer'
 		}
 	},
 	plugins: [vue(), tailwindcss()],

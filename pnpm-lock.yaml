@@ -8,9 +8,9 @@ importers:
 
   .:
     dependencies:
-      '@daidr/minecraft-skin-renderer':
-        specifier: ^0.3.2
-        version: 0.3.2(vue@3.5.35)
+      '@nightdream-cn/minecraft-skin-renderer':
+        specifier: github:NightDreamCN/minecraft-skin-renderer#d16f355
+        version: '@daidr/minecraft-skin-renderer@https://codeload.github.com/NightDreamCN/minecraft-skin-renderer/tar.gz/d16f3558d297900e363bef524e14028650d759f0(vue@3.5.35)'
       '@vueuse/core':
         specifier: ^14.4.0
         version: 14.4.0(vue@3.5.35)
@@ -92,8 +92,9 @@ packages:
     resolution: {integrity: sha512-p7/ABylAYlexb31wtRdIfH9L9A0Z2T/9H6zAqzqndkY2PLkvNNc580wGhp/gGKN4Sp9sQvSkhc6Oga8/O+wTyw==}
     engines: {node: ^22.18.0 || >=24.11.0}
 
-  '@daidr/minecraft-skin-renderer@0.3.2':
-    resolution: {integrity: sha512-OxHI18ih6zABnFH3jhjHLeJNH0gbCiDcxYOSnQgCJ71HbEag0CeQDFFewYXBSPeUm9BwZr+tzSQk1S0hFk7wXQ==}
+  '@daidr/minecraft-skin-renderer@https://codeload.github.com/NightDreamCN/minecraft-skin-renderer/tar.gz/d16f3558d297900e363bef524e14028650d759f0':
+    resolution: {gitHosted: true, integrity: sha512-PC2tbPBGAvwlluh2f/U6lriih7Jc4SCErY6ThGgAD8lV255alEodz2cIZJwreu3Aa1uTz4ubEr2oWLeOAbHGpw==, tarball: https://codeload.github.com/NightDreamCN/minecraft-skin-renderer/tar.gz/d16f3558d297900e363bef524e14028650d759f0}
+    version: 0.3.3
     peerDependencies:
       vue: ^3.3.0
     peerDependenciesMeta:
@@ -804,7 +805,7 @@ snapshots:
       '@babel/helper-string-parser': 8.0.0-rc.6
       '@babel/helper-validator-identifier': 8.0.0-rc.6
 
-  '@daidr/minecraft-skin-renderer@0.3.2(vue@3.5.35)':
+  '@daidr/minecraft-skin-renderer@https://codeload.github.com/NightDreamCN/minecraft-skin-renderer/tar.gz/d16f3558d297900e363bef524e14028650d759f0(vue@3.5.35)':
     optionalDependencies:
       vue: 3.5.35
 
